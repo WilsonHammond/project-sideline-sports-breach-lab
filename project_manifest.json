@@ -1,0 +1,26 @@
+{
+  "project": "Project Sideline",
+  "author": "Wilson Hammond Jr.",
+  "fictional_organization": "Harbor City Monarchs",
+  "valuation_usd": 6400000000,
+  "frameworks": [
+    "NIST CSF 2.0",
+    "NIST SP 800-53 Rev. 5",
+    "ISO/IEC 27001:2022"
+  ],
+  "files": [
+    ".gitignore",
+    "LICENSE",
+    "README.md",
+    "detections/detection_queries.md",
+    "docs/architecture.md",
+    "docs/control_mapping.md",
+    "docs/executive_brief.md",
+    "docs/incident_report.md",
+    "docs/lessons_learned.md",
+    "docs/risk_register.csv",
+    "docs/risk_treatment_plan.md",
+    "evidence/synthetic_event_log.csv",
+    "linkedin_post.md"
+  ]
+}

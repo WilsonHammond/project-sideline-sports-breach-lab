@@ -1,0 +1,13 @@
+Timestamp,Source,Event,Severity,Analyst Interpretation
+2026-03-02 08:41,Email Gateway,Vendor user received counterfeit SharePoint message,Medium,Initial phishing delivery
+2026-03-02 08:47,Entra ID,Successful login from new overseas IP,High,Initial access
+2026-03-02 08:51,Entra ID,New authentication method registered,Critical,Persistence
+2026-03-02 09:03,Exchange Online,Inbox rule created for security-related messages,High,Defense evasion
+2026-03-03 01:14,SharePoint,Searches for suite holders and sponsor contracts,High,Discovery
+2026-03-03 01:31,SharePoint,1.8 GB downloaded from Premium Hospitality site,Critical,Collection
+2026-03-05 02:22,SharePoint,Executive travel folder accessed,Critical,Collection
+2026-03-08 00:49,SharePoint,2.9 GB downloaded from Sponsor Operations site,Critical,Exfiltration
+2026-03-13 07:18,Identity Protection,Impossible travel alert generated,High,Detection
+2026-03-13 07:26,SIEM,Mailbox rule and download anomalies correlated,Critical,Detection
+2026-03-13 07:33,SOC,Vendor identity disabled and sessions revoked,Critical,Containment
+2026-03-13 08:02,Incident Response,SEV-1 incident declared,Critical,Response

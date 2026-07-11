@@ -1,0 +1,7 @@
+Risk ID,Risk,Scenario,Inherent Impact,Inherent Likelihood,Inherent Score,Inherent Rating,Treatment,Residual Impact,Residual Likelihood,Residual Score,Residual Rating,Owner
+R-01,Compromised vendor identity,Credential phishing enables access to cloud resources,5,4,20,Critical,"FIDO2 MFA, conditional access, session risk policies",2,4,8,Moderate,IAM Manager
+R-02,Excessive third-party access,Vendor account can access data beyond its business need,4,5,20,Critical,"Access packages, expiration, quarterly certification",2,3,6,Moderate,GRC Manager
+R-03,Sensitive data exfiltration,High-volume download of customer and sponsor records,5,4,20,Critical,"DLP, labels, download controls, anomaly alerts",2,4,8,Moderate,Data Governance Lead
+R-04,Delayed detection,Fragmented cloud logs delay incident recognition,4,4,16,High,"Central SIEM, 365-day retention, correlation rules",2,3,6,Moderate,SOC Manager
+R-05,Game-day disruption,Identity containment interrupts hospitality operations,4,3,12,High,Fallback accounts and manual continuity procedures,2,2,4,Low,Stadium Operations Director
+R-06,Contractual exposure,Vendor agreement lacks security and notification clauses,4,4,16,High,Updated contract language and audit rights,2,3,6,Moderate,General Counsel
